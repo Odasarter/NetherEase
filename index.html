@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NetherEase — Your Netherlands University Application Partner</title>
+  <meta name="description" content="NetherEase helps you apply to universities in the Netherlands. We manage the entire application: programs, deadlines, documents, and communication—so you can focus on your future." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='0.9em' font-size='90'%3E%F0%9F%8F%AB%3C/text%3E%3C/svg%3E" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#eef2ff', 100: '#e0e7ff', 200: '#c7d2fe', 300: '#a5b4fc',
+              400: '#818cf8', 500: '#6366f1', 600: '#4f46e5', 700: '#4338ca',
+              800: '#3730a3', 900: '#312e81'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, 'Apple Color Emoji', 'Segoe UI Emoji'; }
+  </style>
+</head>
+<body class="bg-white text-slate-800">
+  <!-- Header -->
+  <header class="sticky top-0 z-40 bg-white/80 backdrop-blur border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <a href="#" class="flex items-center gap-2 font-semibold text-slate-900">
+          <span class="inline-flex h-9 w-9 items-center justify-center rounded-md bg-brand-600 text-white">NE</span>
+          <span>NetherEase</span>
+        </a>
+        <nav class="hidden md:flex items-center gap-8 text-sm">
+          <a href="#why-netherease" class="hover:text-brand-600">Why NetherEase</a>
+          <a href="#why-netherlands" class="hover:text-brand-600">Why Netherlands</a>
+          <a href="#features" class="hover:text-brand-600">Features</a>
+          <a href="./plans.html" class="hover:text-brand-600">Plans</a>
+          <a href="https://nether-ease.vercel.app" class="hover:text-brand-600">Portal</a>
+        </nav>
+        <div class="hidden md:flex items-center gap-3">
+          <a href="#contact" class="px-4 py-2 text-sm font-medium border border-slate-300 rounded-md hover:bg-slate-50">Contact</a>
+          <a href="#cta" class="px-4 py-2 text-sm font-medium text-white bg-brand-600 rounded-md hover:bg-brand-700">Get Started</a>
+        </div>
+        <button id="mobileMenuBtn" class="md:hidden inline-flex items-center justify-center h-10 w-10 rounded-md border border-slate-300">
+          <span class="sr-only">Open menu</span>
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16" /></svg>
+        </button>
+      </div>
+      <div id="mobileMenu" class="md:hidden hidden pb-4">
+        <div class="flex flex-col gap-2 text-sm">
+          <a href="#why-netherease" class="px-2 py-2 rounded hover:bg-slate-50">Why NetherEase</a>
+          <a href="#why-netherlands" class="px-2 py-2 rounded hover:bg-slate-50">Why Netherlands</a>
+          <a href="#features" class="px-2 py-2 rounded hover:bg-slate-50">Features</a>
+          <a href="./plans.html" class="px-2 py-2 rounded hover:bg-slate-50">Plans</a>
+          <a href="https://nether-ease.vercel.app" class="px-2 py-2 rounded hover:bg-slate-50">Portal</a>
+          <a href="#contact" class="px-2 py-2 rounded hover:bg-slate-50">Contact</a>
+          <a href="#cta" class="px-2 py-2 rounded text-white bg-brand-600 hover:bg-brand-700">Get Started</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="cta" class="relative overflow-hidden">
+    <div class="absolute inset-0 -z-10 bg-gradient-to-b from-brand-50 to-white"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28">
+      <div class="grid lg:grid-cols-2 gap-10 items-center">
+        <div>
+          <h1 class="text-4xl sm:text-5xl font-bold leading-tight text-slate-900">
+            Study in The Netherlands with us.
+          </h1>
+          <p class="mt-5 text-lg text-slate-600">
+            Embark on your academic journey in the Netherlands with NetherEase – your expert guide to programs, scholarships, and personalized assistance.
+          </p>
+          <div class="mt-8 flex flex-col sm:flex-row gap-3">
+            <a href="#contact" class="inline-flex items-center justify-center px-5 py-3 rounded-md text-white bg-brand-600 hover:bg-brand-700 font-medium">Get online consultation</a>
+            <a href="#services" class="inline-flex items-center justify-center px-5 py-3 rounded-md border border-slate-300 hover:bg-slate-50 font-medium">See how we help</a>
+          </div>
+          <div class="mt-6 flex items-center gap-6 text-sm text-slate-500">
+            <div class="flex items-center gap-2"><span class="h-2.5 w-2.5 rounded-full bg-emerald-500"></span>End-to-end admin handled</div>
+            <div class="flex items-center gap-2"><span class="h-2.5 w-2.5 rounded-full bg-brand-500"></span>Personalized guidance</div>
+          </div>
+        </div>
+        <div class="relative">
+          <div class="relative mx-auto max-w-lg">
+            <div class="aspect-[4/3] rounded-xl border border-slate-200 bg-white shadow-sm overflow-hidden">
+              <div class="h-full w-full grid grid-cols-2">
+                <div class="p-6 flex flex-col justify-between bg-slate-50">
+                  <div>
+                    <div class="text-sm text-slate-500">Checklist</div>
+                    <ul class="mt-2 space-y-2 text-sm">
+                      <li class="flex items-center gap-2"><span class="h-2 w-2 rounded-full bg-emerald-500"></span>Program shortlisting</li>
+                      <li class="flex items-center gap-2"><span class="h-2 w-2 rounded-full bg-emerald-500"></span>Document preparation</li>
+                      <li class="flex items-center gap-2"><span class="h-2 w-2 rounded-full bg-emerald-500"></span>Application submission</li>
+                      <li class="flex items-center gap-2"><span class="h-2 w-2 rounded-full bg-emerald-500"></span>Visa guidance</li>
+                    </ul>
+                  </div>
+                  <div class="text-xs text-slate-500">NetherEase Admin Portal</div>
+                </div>
+                <div class="p-6">
+                  <div class="text-sm text-slate-500">Timeline</div>
+                  <ol class="mt-2 space-y-3 text-sm">
+                    <li class="border-l-2 border-brand-400 pl-3">Profile review</li>
+                    <li class="border-l-2 border-brand-500 pl-3">Program shortlist</li>
+                    <li class="border-l-2 border-brand-600 pl-3">Documents & submission</li>
+                    <li class="border-l-2 border-brand-700 pl-3">Offer & visa</li>
+                  </ol>
+                </div>
+              </div>
+            </div>
+            <div class="absolute -inset-x-6 -bottom-6 -z-10 blur-2xl opacity-60 bg-gradient-to-r from-brand-300 to-emerald-300 h-24"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why NetherEase -->
+  <section id="why-netherease" class="py-16 sm:py-20 border-t border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl">
+        <h2 class="text-3xl font-semibold text-slate-900">Why NetherEase?</h2>
+        <p class="mt-3 text-slate-600">Real support that saves you time and stress.</p>
+      </div>
+      <div class="mt-10 grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="p-6 border border-slate-200 rounded-xl hover:shadow-sm transition">
+          <h3 class="font-semibold">Save time</h3>
+          <p class="mt-2 text-sm text-slate-600">With our personalised guidance, you’ll save time and stress during all the process.</p>
+        </div>
+        <div class="p-6 border border-slate-200 rounded-xl hover:shadow-sm transition">
+          <h3 class="font-semibold">Friendly support</h3>
+          <p class="mt-2 text-sm text-slate-600">Our support team is here to ensure things goes smoothly, so you can focus on your studies correctly.</p>
+        </div>
+        <div class="p-6 border border-slate-200 rounded-xl hover:shadow-sm transition">
+          <h3 class="font-semibold">Personalisation</h3>
+          <p class="mt-2 text-sm text-slate-600">Our agents will provide you with a variety of WO and HBO bachelors based on your preferences.</p>
+        </div>
+        <div class="p-6 border border-slate-200 rounded-xl hover:shadow-sm transition">
+          <h3 class="font-semibold">Guidance</h3>
+          <p class="mt-2 text-sm text-slate-600">We will provide you with the most important knowledge and advice for a new student living in The Netherlands.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Netherlands -->
+  <section id="why-netherlands" class="py-16 sm:py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl">
+        <h2 class="text-3xl font-semibold text-slate-900">Why Netherlands?</h2>
+        <p class="mt-3 text-slate-600">Top-tier education, high opportunities, and an international environment.</p>
+      </div>
+      <div class="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="p-6 border border-slate-200 rounded-xl bg-white">
+          <h3 class="font-semibold">International Country</h3>
+          <p class="mt-2 text-sm text-slate-600">Dutch universities has many international students that come from countries all over the world. Also, 95% of the Dutch people speaks english, so there will be no language barriers.</p>
+        </div>
+        <div class="p-6 border border-slate-200 rounded-xl bg-white">
+          <h3 class="font-semibold">Better for Less</h3>
+          <p class="mt-2 text-sm text-slate-600">The Netherlands is ranked in the Top 3 best countries to study in terms of quality, costs and opportunities.</p>
+        </div>
+        <div class="p-6 border border-slate-200 rounded-xl bg-white">
+          <h3 class="font-semibold">High Opportunities</h3>
+          <p class="mt-2 text-sm text-slate-600">The Netherlands is one of the largest economy in the world and Dutch government wants to attract students and retain talent.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section id="process" class="py-16 sm:py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl">
+        <h2 class="text-3xl font-semibold text-slate-900">How it works</h2>
+        <p class="mt-3 text-slate-600">Simple, transparent, and timeline-driven.</p>
+      </div>
+      <ol class="mt-10 grid lg:grid-cols-4 sm:grid-cols-2 gap-6">
+        <li class="p-6 border border-slate-200 rounded-xl">
+          <div class="text-xs text-slate-500">Step 1</div>
+          <h3 class="mt-1 font-semibold">Free consult</h3>
+          <p class="mt-2 text-sm text-slate-600">Share your profile and goals.</p>
+        </li>
+        <li class="p-6 border border-slate-200 rounded-xl">
+          <div class="text-xs text-slate-500">Step 2</div>
+          <h3 class="mt-1 font-semibold">Shortlist & plan</h3>
+          <p class="mt-2 text-sm text-slate-600">Programs, deadlines, requirements.</p>
+        </li>
+        <li class="p-6 border border-slate-200 rounded-xl">
+          <div class="text-xs text-slate-500">Step 3</div>
+          <h3 class="mt-1 font-semibold">Docs & apply</h3>
+          <p class="mt-2 text-sm text-slate-600">We prepare and submit applications.</p>
+        </li>
+        <li class="p-6 border border-slate-200 rounded-xl">
+          <div class="text-xs text-slate-500">Step 4</div>
+          <h3 class="mt-1 font-semibold">Offer & visa</h3>
+          <p class="mt-2 text-sm text-slate-600">Acceptance, MVV, and onboarding.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="py-16 sm:py-20 border-t border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl">
+        <h2 class="text-3xl font-semibold text-slate-900">Features</h2>
+        <p class="mt-3 text-slate-600">Support across the key parts of your move to the Netherlands.</p>
+      </div>
+      <div class="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="p-6 border border-slate-200 rounded-xl bg-white">
+          <h3 class="font-semibold">University Guidance</h3>
+          <p class="mt-2 text-sm text-slate-600">Our University selection service uses a comprehensive approach to help students choose the best-fit university that aligns with their academic and career goals.</p>
+        </div>
+        <div class="p-6 border border-slate-200 rounded-xl bg-white">
+          <h3 class="font-semibold">Documents</h3>
+          <p class="mt-2 text-sm text-slate-600">Don't worry about documentation! Our service provides accurate assistance with all documentations and deadlines.</p>
+        </div>
+        <div class="p-6 border border-slate-200 rounded-xl bg-white">
+          <h3 class="font-semibold">Housing Assistance</h3>
+          <p class="mt-2 text-sm text-slate-600">We offer guidance and support for students seeking housing options. Whether you're a first-year student or an upperclassman, we're here to help you find safe, affordable, and comfortable housing.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+
+  
+
+  <!-- Contact -->
+  <section id="contact" class="py-16 sm:py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl">
+        <h2 class="text-3xl font-semibold text-slate-900">Speak to an advisor</h2>
+        <p class="mt-3 text-slate-600">Book a free consultation and get your personalized plan.</p>
+      </div>
+      <div class="mt-8 grid lg:grid-cols-2 gap-8">
+        <form class="p-6 border border-slate-200 rounded-xl bg-white shadow-sm" onsubmit="return handleMailto(event)">
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label class="text-sm text-slate-600" for="name">Full name</label>
+              <input id="name" name="name" required class="mt-1 w-full rounded-md border-slate-300 focus:border-brand-500 focus:ring-brand-500" type="text" placeholder="Jane Doe" />
+            </div>
+            <div>
+              <label class="text-sm text-slate-600" for="email">Email</label>
+              <input id="email" name="email" required class="mt-1 w-full rounded-md border-slate-300 focus:border-brand-500 focus:ring-brand-500" type="email" placeholder="jane@example.com" />
+            </div>
+          </div>
+          <div class="mt-4">
+            <label class="text-sm text-slate-600" for="phone">Phone/WhatsApp (optional)</label>
+            <input id="phone" name="phone" class="mt-1 w-full rounded-md border-slate-300 focus:border-brand-500 focus:ring-brand-500" type="text" placeholder="+31 …" />
+          </div>
+          <div class="mt-4">
+            <label class="text-sm text-slate-600" for="message">Your goals</label>
+            <textarea id="message" name="message" rows="4" required class="mt-1 w-full rounded-md border-slate-300 focus:border-brand-500 focus:ring-brand-500" placeholder="Intended program, intake, budget, exams, etc."></textarea>
+          </div>
+          <div class="mt-6 flex items-center gap-3">
+            <button type="submit" class="inline-flex items-center justify-center px-5 py-3 rounded-md text-white bg-brand-600 hover:bg-brand-700 font-medium">Request consult</button>
+            <a target="_blank" href="https://wa.me/" class="text-sm text-brand-700 hover:text-brand-800">Or chat on WhatsApp →</a>
+          </div>
+          <p class="mt-3 text-xs text-slate-500">This form opens your email app with a pre-filled message. We can wire a backend (Formspree, Netlify Forms) later.</p>
+        </form>
+        <div class="p-6 border border-slate-200 rounded-xl bg-slate-50">
+          <div class="flex items-center gap-3">
+            <div class="h-10 w-10 rounded-md bg-brand-600 text-white grid place-items-center">NE</div>
+            <div>
+              <div class="font-semibold">Why NetherEase?</div>
+              <div class="text-sm text-slate-600">Expert guidance, clear timelines, and no administrative hassle.</div>
+            </div>
+          </div>
+          <ul class="mt-6 space-y-3 text-sm text-slate-700">
+            <li class="flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-brand-500"></span>Dedicated advisor for your case</li>
+            <li class="flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-brand-500"></span>Transparent document checklist</li>
+            <li class="flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-brand-500"></span>Deadline tracking and reminders</li>
+            <li class="flex items-center gap-2"><span class="h-1.5 w-1.5 rounded-full bg-brand-500"></span>Interview and visa prep resources</li>
+          </ul>
+          <div class="mt-6 p-4 bg-white border border-slate-200 rounded-lg">
+            <div class="text-xs text-slate-500">Typical timeline</div>
+            <div class="mt-2 grid grid-cols-4 gap-2 text-xs">
+              <div class="p-2 rounded bg-brand-50 text-brand-700">Week 1</div>
+              <div class="p-2 rounded bg-brand-50 text-brand-700">Week 2–4</div>
+              <div class="p-2 rounded bg-brand-50 text-brand-700">Week 5–8</div>
+              <div class="p-2 rounded bg-brand-50 text-brand-700">Week 9+</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-200 py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
+        <div class="flex items-center gap-2">
+          <span class="inline-flex h-9 w-9 items-center justify-center rounded-md bg-brand-600 text-white">NE</span>
+          <div>
+            <div class="font-semibold">NetherEase</div>
+            <div class="text-xs text-slate-500">Study in the Netherlands, simplified.</div>
+          </div>
+        </div>
+        <div class="text-sm text-slate-500">© <span id="year"></span> NetherEase. All rights reserved.</div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu toggle
+    const mobileBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    if (mobileBtn && mobileMenu) {
+      mobileBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+    }
+
+    // Mailto handler for contact form
+    function handleMailto(e) {
+      e.preventDefault();
+      const form = e.target;
+      const name = form.name.value.trim();
+      const email = form.email.value.trim();
+      const phone = form.phone.value.trim();
+      const message = form.message.value.trim();
+      const subject = encodeURIComponent(`Consultation request — ${name}`);
+      const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\nPhone: ${phone}\n\nGoals:\n${message}`);
+      const recipient = 'support@netherease.com'; // TODO: replace with your email
+      window.location.href = `mailto:${recipient}?subject=${subject}&body=${body}`;
+      return false;
+    }
+
+    // Year in footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

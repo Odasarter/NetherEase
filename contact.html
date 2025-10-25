@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact — NetherEase</title>
+  <meta name="description" content="Contact NetherEase for a free consultation about studying in the Netherlands." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='0.9em' font-size='90'%3E%F0%9F%93%A7%3C/text%3E%3C/svg%3E" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: { 50: '#eef2ff', 100: '#e0e7ff', 200: '#c7d2fe', 300: '#a5b4fc', 400: '#818cf8', 500: '#6366f1', 600: '#4f46e5', 700: '#4338ca', 800: '#3730a3', 900: '#312e81' }
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, 'Apple Color Emoji', 'Segoe UI Emoji'; }
+  </style>
+</head>
+<body class="bg-white text-slate-800">
+  <!-- Header -->
+  <header class="sticky top-0 z-40 bg-white/80 backdrop-blur border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <a href="./index.html" class="flex items-center gap-2 font-semibold text-slate-900">
+          <span class="inline-flex h-9 w-9 items-center justify-center rounded-md bg-brand-600 text-white">NE</span>
+          <span>NetherEase</span>
+        </a>
+        <nav class="hidden md:flex items-center gap-8 text-sm">
+          <a href="./index.html#why-netherease" class="hover:text-brand-600">Why NetherEase</a>
+          <a href="./index.html#why-netherlands" class="hover:text-brand-600">Why Netherlands</a>
+          <a href="./index.html#features" class="hover:text-brand-600">Features</a>
+          <a href="./plans.html" class="hover:text-brand-600">Plans</a>
+        </nav>
+        <div class="hidden md:flex items-center gap-3">
+          <a href="#contact" class="px-4 py-2 text-sm font-medium border border-slate-300 rounded-md hover:bg-slate-50">Contact</a>
+          <a href="./index.html#cta" class="px-4 py-2 text-sm font-medium text-white bg-brand-600 rounded-md hover:bg-brand-700">Get Started</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Contact Hero -->
+  <section class="relative overflow-hidden">
+    <div class="absolute inset-0 -z-10 bg-gradient-to-b from-brand-50 to-white"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
+      <div class="max-w-2xl">
+        <h1 class="text-4xl font-bold text-slate-900">Contact the NetherEase orientation team</h1>
+        <p class="mt-4 text-slate-600">Any question? Ask us freely through our email :)</p>
+        <p class="mt-2 font-medium text-slate-900">support@netherease.com</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Form -->
+  <section id="contact" class="py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-8">
+        <form class="p-6 border border-slate-200 rounded-xl bg-white shadow-sm" onsubmit="return handleMailto(event)">
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label class="text-sm text-slate-600" for="name">Full name</label>
+              <input id="name" name="name" required class="mt-1 w-full rounded-md border-slate-300 focus:border-brand-500 focus:ring-brand-500" type="text" placeholder="Jane Doe" />
+            </div>
+            <div>
+              <label class="text-sm text-slate-600" for="email">Email</label>
+              <input id="email" name="email" required class="mt-1 w-full rounded-md border-slate-300 focus:border-brand-500 focus:ring-brand-500" type="email" placeholder="jane@example.com" />
+            </div>
+          </div>
+          <div class="mt-4">
+            <label class="text-sm text-slate-600" for="phone">Phone/WhatsApp (optional)</label>
+            <input id="phone" name="phone" class="mt-1 w-full rounded-md border-slate-300 focus:border-brand-500 focus:ring-brand-500" type="text" placeholder="+31 …" />
+          </div>
+          <div class="mt-4">
+            <label class="text-sm text-slate-600" for="message">Your goals</label>
+            <textarea id="message" name="message" rows="5" required class="mt-1 w-full rounded-md border-slate-300 focus:border-brand-500 focus:ring-brand-500" placeholder="Intended program, intake, budget, exams, etc."></textarea>
+          </div>
+          <div class="mt-6 flex items-center gap-3">
+            <button type="submit" class="inline-flex items-center justify-center px-5 py-3 rounded-md text-white bg-brand-600 hover:bg-brand-700 font-medium">Request consult</button>
+            <a target="_blank" href="https://wa.me/" class="text-sm text-brand-700 hover:text-brand-800">Or chat on WhatsApp →</a>
+          </div>
+          <p class="mt-3 text-xs text-slate-500">This form opens your email app with a pre-filled message. We can wire a backend later.</p>
+        </form>
+        <div class="p-6 border border-slate-200 rounded-xl bg-slate-50">
+          <div class="font-semibold">Stay up-to-date with NetherEase offers</div>
+          <div class="mt-2 text-sm text-slate-600">Subscribe to our newsletter</div>
+          <form class="mt-4 flex gap-3" onsubmit="return handleNewsletter(event)">
+            <input id="nl-email" type="email" required placeholder="you@example.com" class="w-full rounded-md border-slate-300 focus:border-brand-500 focus:ring-brand-500" />
+            <button class="px-4 py-2 rounded-md text-white bg-brand-600 hover:bg-brand-700 text-sm">Subscribe</button>
+          </form>
+          <p id="nl-msg" class="mt-2 text-xs text-slate-500">We’ll connect this to your email provider later.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-200 py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
+        <div class="flex items-center gap-2">
+          <span class="inline-flex h-9 w-9 items-center justify-center rounded-md bg-brand-600 text-white">NE</span>
+          <div>
+            <div class="font-semibold">NetherEase</div>
+            <div class="text-xs text-slate-500">Study in the Netherlands, simplified.</div>
+          </div>
+        </div>
+        <div class="text-sm text-slate-500">© <span id="year"></span> NetherEase. All rights reserved.</div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function handleMailto(e) {
+      e.preventDefault();
+      const form = e.target;
+      const name = form.name.value.trim();
+      const email = form.email.value.trim();
+      const phone = form.phone.value.trim();
+      const message = form.message.value.trim();
+      const subject = encodeURIComponent(`Consultation request — ${name}`);
+      const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\nPhone: ${phone}\n\nGoals:\n${message}`);
+      const recipient = 'support@netherease.com';
+      window.location.href = `mailto:${recipient}?subject=${subject}&body=${body}`;
+      return false;
+    }
+    function handleNewsletter(e) {
+      e.preventDefault();
+      const el = document.getElementById('nl-msg');
+      el.textContent = 'Thanks! We will wire this to your provider next.';
+      return false;
+    }
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
